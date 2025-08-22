@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
 import 'package:miniplayer/core/const/app_colors.dart';
+import 'package:miniplayer/features/player/views/player.dart';
 import 'package:miniplayer/features/playlist/controllers/playlist_controller.dart';
 import 'package:on_audio_query/on_audio_query.dart';
 
@@ -10,7 +11,7 @@ class Playlist extends GetView<PlaylistController> {
 
   @override
   Widget build(BuildContext context) {
-    controller;
+    
     return Scaffold(
       backgroundColor: AppColors.darkColor,
       appBar: AppBar(
@@ -75,7 +76,7 @@ class Playlist extends GetView<PlaylistController> {
                       ? Icon(Icons.play_arrow, color:AppColors.whiteColor)
                       : null,
                   onTap: () {
-                    // Get.to(() => Player(data: snapshot.data!));
+                    Get.to(() => Player(data: controller.audio, index: index,));
 
                     controller.playSong(audio.uri, index);
                   },

@@ -10,7 +10,7 @@ class Pages {
    static List<GetPage<dynamic>> pages =[
      
      GetPage(name: Routes.playlist, page: () => Playlist(), binding: PlaylistBinding()),
-     GetPage(name: Routes.player, page: () => Player(), binding: PlayerBindings())
+    //  GetPage(name: Routes.player, page: () => Player(), binding: PlayerBindings())
 
 
    ];

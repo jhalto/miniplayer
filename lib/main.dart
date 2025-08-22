@@ -14,8 +14,12 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return GetMaterialApp(
-      title: 'Flutter Demo',
+      title: 'Mini Player',
       theme: ThemeData(
+       scaffoldBackgroundColor: Color(0xff0A071E),
+      //  iconTheme: IconThemeData(
+      //   color: 
+      //  ),    
         // This is the theme of your application.
         //
         // TRY THIS: Try running your application with "flutter run". You'll see
